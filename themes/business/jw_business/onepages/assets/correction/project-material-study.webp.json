@@ -1,0 +1,14 @@
+{
+  "author": "JW SOFT",
+  "date": "2026-09-29",
+  "acquiredAt": "2026-09-29",
+  "sha256": "37320c0843058e3edb012d0e5fe5bd985a69ed50589e67e55af7fbad2bf0e775",
+  "owner": "onepage-projects",
+  "kind": "ai-generated-image",
+  "tool": "OpenAI built-in imagegen",
+  "source": "example-assets/source-7ea3e73e1d0945f7.png",
+  "license": "LicenseRef-OpenAI-Generated-Asset",
+  "origin": "openai:seven-onepages-20260929-project-material-study",
+  "prompt": "Architectural material study SAI: concrete, walnut, champagne aluminum, fluted glass and charcoal textile on ivory drafting paper. Natural raking light, physical independent samples, no people.",
+  "transparent_background": false
+}
