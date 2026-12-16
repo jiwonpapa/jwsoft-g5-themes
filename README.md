@@ -6,7 +6,7 @@
 
 ![JW-Business 메인 1번 PC 첫 화면과 상단 메뉴](themes/business/jw_business/quality/evidence/current-20260929/interactions/home-1-desktop-scroll-reveal-before.png)
 
-> **개발 버전 1.0.0-dev.1** · 공개본의 [페이지 목록](themes/business/jw_business/quality/contract.json)에서 23종은 준비 상태로 표시되며 54종은 준비 중입니다. 정식 배포 ZIP은 아직 없습니다. 운영 사이트에 적용하기 전에 [상용 라이선스](themes/business/jw_business/LICENSE.txt)와 [제3자 자료 이용 조건](themes/business/jw_business/THIRD_PARTY_NOTICES.md)을 확인하세요.
+> **개발 버전 1.0.0-dev.1** · 공개본의 [페이지 목록](themes/business/jw_business/quality/contract.json)에서 23종은 준비 상태로 표시되며 54종은 준비 중입니다. 정식 배포 ZIP은 아직 없습니다. **자체 코드에 [Apache 2.0](#라이선스) 적용** · 그누보드 파생 코드와 이미지 등은 별도 조건을 확인하세요.
 
 ## 스크린샷
 
@@ -83,6 +83,22 @@
 - **홈 선택** — `/theme/jw_business/index_2.php`를 열어 메인 #2를 미리 봅니다. 적용하려면 기존 `index.php`를 백업한 뒤 같은 폴더의 `index_2.php`를 `index.php`로 복사합니다. 모바일 전용 진입점 `mobile/index.php`도 별도로 확인하세요. [홈 변경 설명서](themes/business/jw_business/docs/manual/HOME-SELECTION.md)
 - **메뉴 연결** — 관리자 **환경설정 → 메뉴설정**에서 메뉴명에 ‘기업개요’, 링크에 `/pages/company-overview-2.php`를 입력합니다. 그누보드가 하위 폴더에 설치돼 있으면 링크 앞에 설치 경로를 붙이세요.
 - **회사 정보** — 설치된 `theme/jw_business/` 안에서 `custom.example/site.php`를 `custom/site.php`로 복사하고 브랜드명과 연락처를 수정합니다. 시연용 실적·사진·주소도 실제 자료로 교체하세요. [사이트 설정 설명서](themes/business/jw_business/docs/manual/SITE-SETTINGS.md)
+
+## 라이선스
+
+Copyright © 2026 JW SOFT
+
+JW SOFT는 이 공개본에서 직접 작성하고 권리를 보유한 소스 코드와 해당 코드의 빌드 결과물에 대해 Apache License, Version 2.0에 따른 이용을 허락합니다. 기존 파일에 ‘JW SOFT Commercial License’ 또는 ‘All rights reserved’ 표시가 남아 있어도 이 허락은 유효합니다. 이 허락을 이용하는 데 구매나 별도의 상용 계약은 필요하지 않습니다.
+
+- Apache 2.0 조건에 따라 상업적 사용, 수정, 재배포와 판매가 가능합니다. 재배포할 때는 라이선스 사본을 제공하고, 변경한 파일에 변경 사실을 명시하며, 제4조에 따라 저작권·출처 등의 고지를 유지하세요.
+- GnuBoard5 Basic 파생 파일은 LGPL-2.1-only를 유지합니다. 외부 라이브러리, 글꼴, 아이콘 등에는 각 권리자의 조건이 적용됩니다. 혼합 파일에서도 제3자 권리는 그대로 유지됩니다.
+- 사진, 삽화, 스크린샷, 로고, 상표 및 별도 디자인 자료에 대한 이용권은 이 코드 이용 허락에 포함되지 않습니다. 별도 허락이나 해당 자료의 이용 조건을 확인하고, 권한이 불분명한 자료는 직접 확보한 자료로 교체하세요.
+
+**보증과 지원** — 이 공개본은 현 상태 그대로 제공됩니다. 설치, 백업, 보안 점검과 운영은 사용자가 담당합니다. JW SOFT는 공개본에 대해 기술지원, 오류 수정, 보안 패치 또는 업데이트 제공을 약속하지 않습니다. 관계 법령이 허용하는 범위에서 품질·호환성 등을 보증하지 않으며 데이터 손실, 서비스 중단 등 사용으로 발생한 손해에 대한 책임을 제한합니다. 구체적인 범위는 Apache 2.0 제7~9조를 따릅니다. 별도 계약에 따른 기존 의무와 법률상 배제할 수 없는 책임은 유지됩니다.
+
+[Apache 2.0 원문](https://www.apache.org/licenses/LICENSE-2.0.txt) · [저장소 내 Apache 2.0 사본](themes/business/jw_business/LICENSES/typescript-Apache-2.0.txt) · [그누보드 LGPL](themes/business/jw_business/LICENSES/gnuboard5-LGPL-2.1.txt) · [제3자 고지](themes/business/jw_business/THIRD_PARTY_NOTICES.md)
+
+기존 상용 배포 문서의 구매자 전용 조건, 재판매 제한 및 12개월 지원 정책은 위 Apache 2.0 허락에 따라 사용하는 자체 코드에 적용되지 않습니다.
 
 ## 개발자 문서
 
